@@ -19,8 +19,7 @@ html,body{min-height:100vh;font-family:'Manrope',sans-serif;color:var(--w);backg
    остаётся просто чёрной вместо картинки. На Android та же вёрстка выглядела нормально,
    поэтому баг было не видно без реального iPhone. position:fixed на настоящем DOM-элементе
    (вместо background-attachment:fixed) на iOS работает надёжно — см. .bg-photo ниже. */
-.bg-photo{position:fixed;inset:0;z-index:-2;background:url("https://motyaxa.github.io/ewr/miniapp/1.svg
-   ") center center/cover no-repeat;}
+.bg-photo{position:fixed;inset:0;z-index:-2;background:url(https://motyaxa.github.io/ewr/miniapp/1.svg) center center/cover no-repeat;}
 body::before{content:'';position:fixed;inset:0;background:
   radial-gradient(ellipse 80% 50% at 20% 20%,rgba(240,168,184,.07) 0%,transparent 60%),
   radial-gradient(ellipse 60% 40% at 80% 80%,rgba(100,50,120,.1) 0%,transparent 60%);
